@@ -73,7 +73,7 @@ jobs:
       # Fail if the public API breaks compatibility with the latest crates.io release without a
       # matching major (or, before 1.0, minor) version bump.
       - name: Check semver compatibility
-        uses: obi1kenobi/cargo-semver-checks-action@6b69fcf40e9b5fb17adeb57e4b6ecd020649a239 # v2.9
+        uses: obi1kenobi/cargo-semver-checks-action@ca1782ea2c032f531b2c3fc696c447fa4962536d # v2.10
         with:
           rust-toolchain: manual
 
@@ -307,7 +307,7 @@ jobs:
           (cd dist && sha256sum markfmt-* install.sh install.ps1 > SHA256SUMS.txt && cat SHA256SUMS.txt)
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: dist/*
           generate_release_notes: true
